@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    font-size: 24px;
+}
+
+.ota {
+    
+    display: flex;
+    gap: 10px;
+    border-color: black;
+     justify-content: center; 
+  align-items: center; 
+  background-color: yellow;
+   margin-bottom: 10px;
+    background: yellow;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+
+  
+  
+
+
+}
+
+
+.btn {
+     width: 350px;
+     height: 40px;
+    display: flex;
+    background-color: rgb(43, 255, 0);
+     display: flex;
+  justify-content: center; 
+  align-items: center;  
+  color: white;
+  border: none;
+  padding: 14px 140px;
+  font-size: 16px;
+  cursor: pointer;
+   background: #28a745;
+  color: white;
+  cursor: pointer;
+    
+    
+}
+
+.Javobi {
+    display: flex;
+    background-color: red;
+    padding-left: 20px;
+    margin-top: 10px;
+     justify-content: center;
+  align-items: center; 
+   width: 350px;
+  height: 40px;
+  background: #b91c1c;
+}
